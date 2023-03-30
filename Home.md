@@ -19,3 +19,16 @@ The following pinouts are currently configured for the STM32 evaluation board, w
 * **SPI CS**: PF12
 * **SPI MISO**: ????
 * **LCD RS**: PD15
+
+## Orient LCD Display
+The LCD has the following pinout (as described in [LCD Display Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/AMC2004AR-B-B6WTDW-SPI-specsheet.pdf))
+* **pin n°1**: LED+ (Power Supply +)
+* **pin n°2**: LED- (Power Supply -) 
+* **pin n°3**: GND
+* **pin n°4**: Supply Voltage Logic (5.0 V)
+* **pin n°5**: SPI Clock
+* **pin n°6**: SPI MISO
+* **pin n°7**: Operating Voltage LCD (V0) value -> ???
+* **pin n°8**: SPI CS (active low)
+* **pin n°9**: Register Select (RS)
+* **pin n°10**: n.c.
