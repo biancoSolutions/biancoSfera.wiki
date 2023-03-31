@@ -17,7 +17,7 @@ The following pinouts are currently configured for the STM32 evaluation board, w
 * **SPI MOSI**: PA07
 * **SPI CLOCK**: PA05
 * **SPI CS**: PF12
-* **SPI MISO**: ????
+* **SPI MISO**: PA06
 * **LCD RS**: PD15
 
 ## Orient LCD Display
