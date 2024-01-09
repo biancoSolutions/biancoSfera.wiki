@@ -22,13 +22,13 @@ The following pinouts are currently configured for the STM32 evaluation board, w
 
 ## Orient LCD Display
 The LCD has the following pinout (as described in [LCD Display Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/AMC2004AR-B-B6WTDW-SPI-specsheet.pdf))
-* **pin n°1**: LED+ (Power Supply +)
-* **pin n°2**: LED- (Power Supply -) 
-* **pin n°3**: GND
-* **pin n°4**: Supply Voltage Logic (5.0 V)
+* **pin n°1**: LED+ (Power Supply +) 4.2 V
+* **pin n°2**: LED- (Power Supply -)  0 V
+* **pin n°3**: GND (for STM32 → CN8 GND)
+* **pin n°4**: Supply Voltage Logic (5.0 V) (for STM32 → CN8 5V)
 * **pin n°5**: SPI Clock
 * **pin n°6**: SPI MISO
-* **pin n°7**: Operating Voltage LCD (V0) value -> ???
+* **pin n°7**: Operating Voltage LCD (V0) value -> 0.5 V (w/ STM32 CN8 GND)
 * **pin n°8**: SPI CS (active low)
 * **pin n°9**: Register Select (RS)
 * **pin n°10**: n.c.
