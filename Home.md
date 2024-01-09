@@ -1,5 +1,7 @@
 Welcome to the biancoSfera wiki!
 
+Working STM32 commit: c1931cc
+
 # 01_HW
 This chapter describes the HW setup(s) for the biancoSfera project.
 
