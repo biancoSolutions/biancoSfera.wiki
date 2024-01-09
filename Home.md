@@ -1,6 +1,6 @@
 Welcome to the biancoSfera wiki!
 
-Working STM32 commit: c1931cc
+_Working STM32 commit: c1931cc_
 
 # 01_HW
 This chapter describes the HW setup(s) for the biancoSfera project.
@@ -16,6 +16,7 @@ The following pinouts are currently configured for the M0+ evaluation board, wit
 
 ## STM32 Nucleo eval board
 The following pinouts are currently configured for the STM32 evaluation board, within the biancoSfera project:
+* connected via Micro USB - not USB C
 * **SPI MOSI**: PA07
 * **SPI CLOCK**: PA05
 * **SPI CS**: PF12
