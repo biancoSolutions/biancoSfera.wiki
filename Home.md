@@ -5,16 +5,15 @@ _Working STM32 commit: c1931cc_
 # 01_HW
 This chapter describes the HW setup(s) for the biancoSfera project.
 
-## M0+ eval board
+## M0+ eval board (see [SAM D21 M0+ Board Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/SAM_D21_DA1_Family_DataSheet_DS40001882F.pdf))
 The following pinouts are currently configured for the M0+ evaluation board, within the biancoSfera project:
 * **SPI MOSI:** PB22
 * **SPI CLOCK**: PB23
 * **SPI CS**: PB17
 * **SPI MISO**: ????
-* **LCD RS**: PB10
+* **LCD RS**: PB10 
 
-
-## STM32 Nucleo eval board
+## STM32 Nucleo eval board (see [Nucleo 144 Board Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/um2861-stm32u5-nucleo144-board-mb1549-stmicroelectronics.pdf))
 The following pinouts are currently configured for the STM32 evaluation board, within the biancoSfera project:
 * connected via Micro USB - not USB C
 * **SPI MOSI**: PA07
