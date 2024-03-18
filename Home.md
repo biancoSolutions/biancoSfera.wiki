@@ -1,6 +1,6 @@
 Welcome to the biancoSfera wiki!
 
-# Table of Contents
+### Table of Contents
 - [01_HW](#01_HW)  
    - [M0+ eval board](#M0+)  
    - [STM32 Nucleo eval board](#STM32)
