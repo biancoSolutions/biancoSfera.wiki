@@ -39,4 +39,4 @@ The LCD has the following pinout (as described in [LCD Display Data Sheet](https
 This chapter defines some SW elements of the biancoSfera projects.
 
 ## BSTP (biancoSfera TP)
-<img src="https://github.com/biancoSolutions/biancoSferaDocs/blob/main/01_Documentation/BSTP_Single_Frame.png" width="350" />
+* <img src="https://github.com/biancoSolutions/biancoSferaDocs/blob/main/01_Documentation/BSTP_Single_Frame.png" width="600" />
