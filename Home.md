@@ -1,8 +1,8 @@
 Welcome to the biancoSfera wiki!
 
 #Table of Contents
-[01_HW](#01_HW)  
-[M0+ eval board](#M0+)  
+- [01_HW](#01_HW)  
+-- [M0+ eval board](#M0+)  
 
 _Working STM32 commit: c1931cc_
 
