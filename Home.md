@@ -8,7 +8,7 @@ Welcome to the biancoSfera wiki!
 - [02_SW](#02_SW)
    - [BSTP (biancoSfera TP)](#BSTP)
 
-_Working STM32 commit: c1931cc_
+
 
 # 01_HW
 This chapter describes the HW setup(s) for the biancoSfera project.
@@ -32,6 +32,7 @@ The following pinouts are currently configured for the STM32 evaluation board, w
 
 ## Orient LCD Display
 The LCD has the following pinout (as described in [LCD Display Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/AMC2004AR-B-B6WTDW-SPI-specsheet.pdf))
+_Working STM32 commit: c1931cc_
 * **pin n°1**: LED+ (Power Supply +) 4.2 V
 * **pin n°2**: LED- (Power Supply -)  0 V
 * **pin n°3**: GND (for STM32 → CN8 GND)
