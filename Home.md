@@ -22,6 +22,7 @@ The following pinouts are currently configured for the M0+ evaluation board, wit
 * **LCD RS**: PB10 
 
 ## STM32 Nucleo eval board (see [Nucleo 144 Board Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/um2861-stm32u5-nucleo144-board-mb1549-stmicroelectronics.pdf))
+_Working STM32 commit: c1931cc_
 The following pinouts are currently configured for the STM32 evaluation board, within the biancoSfera project:
 * connected via Micro USB - not USB C
 * **SPI MOSI**: PA07
@@ -32,7 +33,6 @@ The following pinouts are currently configured for the STM32 evaluation board, w
 
 ## Orient LCD Display
 The LCD has the following pinout (as described in [LCD Display Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/AMC2004AR-B-B6WTDW-SPI-specsheet.pdf))
-_Working STM32 commit: c1931cc_
 * **pin n°1**: LED+ (Power Supply +) 4.2 V
 * **pin n°2**: LED- (Power Supply -)  0 V
 * **pin n°3**: GND (for STM32 → CN8 GND)
