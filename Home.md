@@ -23,6 +23,7 @@ The following pinouts are currently configured for the M0+ evaluation board, wit
 
 ## STM32 Nucleo eval board (see [Nucleo 144 Board Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/um2861-stm32u5-nucleo144-board-mb1549-stmicroelectronics.pdf))
 _Working STM32 commit: c1931cc_
+
 The following pinouts are currently configured for the STM32 evaluation board, within the biancoSfera project:
 * connected via Micro USB - not USB C
 * **SPI MOSI**: PA07
