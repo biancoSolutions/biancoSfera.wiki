@@ -2,11 +2,11 @@ Welcome to the biancoSfera wiki!
 
 ### Table of Contents
 - [01_HW](#01_HW)  
-   - [M0+ eval board](#M0+)  
-   - [STM32 Nucleo eval board](#m0-eval-board-see-sam-d21-m0-board-data-sheet)
-   - [Orient LCD Display](#Orient)
+   - [M0+ eval board](#m0-eval-board-see-sam-d21-m0-board-data-sheet)  
+   - [STM32 Nucleo eval board](#stm32-nucleo-eval-board-see-nucleo-144-board-data-sheet)
+   - [Orient LCD Display](#orient-lcd-display)
 - [02_SW](#02_SW)
-   - [BSTP (biancoSfera TP)](#BSTP)
+   - [BSTP (biancoSfera TP)](#bstp-biancosfera-tp)
 
 
 
