@@ -34,3 +34,9 @@ The LCD has the following pinout (as described in [LCD Display Data Sheet](https
 * **pin n°8**: SPI CS (active low)
 * **pin n°9**: Register Select (RS)
 * **pin n°10**: n.c.
+
+# 02_SW
+This chapter defines some SW elements of the biancoSfera projects.
+
+## BSTP (biancoSfera TP)
+![bstp single frame description](https://github.com/biancoSolutions/biancoSferaDocs/blob/main/01_Documentation/BSTP_Single_Frame.png | width=350)
