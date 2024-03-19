@@ -55,5 +55,4 @@ This chapter defines some SW elements of the biancoSfera projects.
 <img src="https://github.com/biancoSolutions/biancoSferaDocs/blob/main/01_Documentation/BSTP_Flow_Control_Frame.png" width="500" />
 
 ## RFM69 Sample Library (CPP)
-[LowPowerLab RFM69]
-https://github.com/LowPowerLab/RFM69/tree/205ec516ea8613a6fa0f6332d9b5155f89b9dee6
+[LowPowerLab RFM69](https://github.com/LowPowerLab/RFM69/tree/205ec516ea8613a6fa0f6332d9b5155f89b9dee6)
