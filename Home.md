@@ -45,7 +45,7 @@ The LCD has the following pinout (as described in [LCD Display Data Sheet](https
 * **pin n°9**: Register Select (RS)
 * **pin n°10**: n.c.
 
-## RF69H (Datasheet [RF69H Datasheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/RFM69H-V1.3.pdf))
+## RF69H (see [RF69H Datasheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/RFM69H-V1.3.pdf))
 
 ### Problems
 
