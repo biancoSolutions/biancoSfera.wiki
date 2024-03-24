@@ -45,6 +45,14 @@ The LCD has the following pinout (as described in [LCD Display Data Sheet](https
 * **pin n°9**: Register Select (RS)
 * **pin n°10**: n.c.
 
+##RF69H (Datasheet [RF69H Datasheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/RFM69H-V1.3.pdf))
+
+### Problems
+
+* The Pitch of the RF69H is too small for simple Jumper Cables
+
+
+
 # 02_SW
 This chapter defines some SW elements of the biancoSfera projects.
 
