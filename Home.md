@@ -18,7 +18,7 @@ The following pinouts are currently configured for the M0+ evaluation board, wit
 * **SPI MOSI:** PB22
 * **SPI CLOCK**: PB23
 * **SPI CS**: PB17
-* **SPI MISO**: ????
+* **SPI MISO**: PB16
 * **LCD RS**: PB10 
 
 ## STM32 Nucleo eval board (see [Nucleo 144 Board Data Sheet](https://github.com/biancoSolutions/biancoSfera/blob/main/01_HW/001_datasheets/um2861-stm32u5-nucleo144-board-mb1549-stmicroelectronics.pdf))
