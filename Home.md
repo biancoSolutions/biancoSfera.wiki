@@ -64,3 +64,9 @@ This chapter defines some SW elements of the biancoSfera projects.
 
 ## RFM69 Sample Library (CPP)
 [LowPowerLab RFM69](https://github.com/LowPowerLab/RFM69/tree/205ec516ea8613a6fa0f6332d9b5155f89b9dee6)
+
+## RFM69 Sample Library (C)
+[LowPowerLab RFM69 Port](https://github.com/cristi85/RFM69)
+
+## RFM69 Kernel Module (Pi / BBB)
+[RFM69 Kernel Module](https://github.com/gkaindl/rfm12b-linux)
